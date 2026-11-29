@@ -13,12 +13,11 @@ toc: false
 ### Master Program
 
 1. 🇨🇳 Enhong Mu (w/ Tatsuhiro Tsuchiya), OsakaU, 2026.10-
-2. 🇯🇵 Yuki Tsuzuku (w/ Kenji Tei), ScienceTokyo, 2026.4-
-3. 🇯🇵 Yusei Ishimizu (w/ Kenji Tei), ScienceTokyo, 2025.4- · BS 2025
-4. 🇯🇵 Shogo Morita (w/ Kenji Tei), ScienceTokyo, 2025.4- · BS 2025
-5. 🇯🇵 Ryoya Koyama (w/ Kenji Tei), ScienceTokyo, 2025.4-
-6. 🇯🇵 Ryuta Aoyagi (w/ Kenji Tei), ScienceTokyo, 2025.4-
-<!-- 7. 🇨🇳 Shanmin Zhou (w/ Kenji Tei), Waseda, 2024.10- · BS 2024 -->
+2. 🇯🇵 Yusei Ishimizu (w/ Kenji Tei), ScienceTokyo, 2025.4- · BS 2025
+3. 🇯🇵 Shogo Morita (w/ Kenji Tei), ScienceTokyo, 2025.4- · BS 2025
+4. 🇯🇵 Ryoya Koyama (w/ Kenji Tei), ScienceTokyo, 2025.4-
+5. 🇯🇵 Ryuta Aoyagi (w/ Kenji Tei), ScienceTokyo, 2025.4-
+6. 🇨🇳 Shanmin Zhou (w/ Kenji Tei), Waseda, 2024.10- · BS 2024
 
 ### Bachelor Program
 
@@ -54,12 +53,11 @@ Degrees completed in the group, with graduation years; → shows the first posit
 6. 🇨🇳 Tianchen Wang — MS 2024, Waseda (w/ Kenji Tei)
 7. 🇨🇳 Qingxin Chen — MS 2024, Waseda (w/ Kenji Tei) → LINE
 8. 🇯🇵 Ryotaro Abe — MS 2024, Waseda (w/ Kenji Tei)
-9. 🇨🇳 Shanmin Zhou — BS 2024, Waseda (w/ Kenji Tei)
-10. 🇮🇳 Gurseerat — BS 2024, Waseda (w/ Kenji Tei)
-11. 🇺🇸 Justin Miyoshi — BS 2024, Waseda (w/ Kenji Tei)
-12. 🇯🇵 Kenta Suzuki — BS 2024, Waseda (w/ Kenji Tei)
-13. 🇨🇳 Yichen Ding — MS 2023, Waseda (w/ Kenji Tei)
-14. 🇨🇳 Jiajun Gu — MS 2023, Waseda (w/ Kenji Tei) → Huawei
+9. 🇮🇳 Gurseerat — BS 2024, Waseda (w/ Kenji Tei)
+10. 🇺🇸 Justin Miyoshi — BS 2024, Waseda (w/ Kenji Tei)
+11. 🇯🇵 Kenta Suzuki — BS 2024, Waseda (w/ Kenji Tei)
+12. 🇨🇳 Yichen Ding — MS 2023, Waseda (w/ Kenji Tei)
+13. 🇨🇳 Jiajun Gu — MS 2023, Waseda (w/ Kenji Tei) → Huawei
 
 ### Visiting & Intern Students
 
