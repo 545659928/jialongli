@@ -40,26 +40,29 @@ toc: false
 
 <!-- 已经毕业的值显示毕业年份。比如2024.4-2026.3写2026 -->
 
-Year shows the graducation year
+Year shows the graduation year; → shows the first position after graduation.
 
 <!-- ### PhD Program -->
+<!-- 1. 🇨🇳 Jinyu Cai (w/ Kenji Tei), Waseda, 2026 → Startup Founder & CEO -->
 
 
 ### Master Program
 
-1. 🇯🇵 Toshihide Ubukata (w/ Kenji Tei), Waseda, 2026
+1. 🇯🇵 Toshihide Ubukata (w/ Kenji Tei), Waseda, 2026 → Woven by Toyota
 2. 🇨🇳 Yitong Shi (w/ Kenji Tei), ScienceTokyo, 2026
 3. 🇯🇵 Ayumi Takai (w/ Kenji Tei), ScienceTokyo, 2026
 <!-- 4. 🇨🇳 Chenyu Hu (w/ Zheng Yang, Mingyue Zhang), SWU, 2025 -->
 5. 🇨🇳 Nianzhao Zheng (w/ Kenji Tei), Waseda, 2024
-6. 🇨🇳 Zhenyu Mao (w/ Kenji Tei), Waseda, 2024
+6. 🇨🇳 Zhenyu Mao (w/ Kenji Tei), Waseda, 2024 → PhD, City University of Hong Kong
 7. 🇮🇳 Prasanth (w/ Kenji Tei), Waseda, 2023
 8. 🇨🇳 Jinyu Cai (w/ Kenji Tei), Waseda, 2023
 9. 🇨🇳 Tianchen Wang (w/ Kenji Tei), Waseda, 2023
-10. 🇨🇳 Qingxin Chen (w/ Kenji Tei), Waseda, 2023
+10. 🇨🇳 Qingxin Chen (w/ Kenji Tei), Waseda, 2023 → LINE
 11. 🇯🇵 Ryotaro Abe (w/ Kenji Tei), Waseda, 2023
 12. 🇨🇳 Yichen Ding (w/ Kenji Tei), Waseda, 2022
-13. 🇨🇳 Jiajun Gu (w/ Kenji Tei), Waseda, 2022
+13. 🇨🇳 Jiajun Gu (w/ Kenji Tei), Waseda, 2022 → Huawei
+<!-- 🇯🇵 Yusei Ishimizu (w/ Kenji Tei), ScienceTokyo, 2027 → Keyence -->
+<!-- 🇯🇵 Ryoya Koyama (w/ Kenji Tei), ScienceTokyo, 2027 → Hakuhodo -->
 
 ### Bachelor Program
 
