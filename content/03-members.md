@@ -48,7 +48,7 @@ Degrees completed in the group, with graduation years; → shows the first posit
 2. 🇯🇵 Ayumi Takai — MS 2026, ScienceTokyo (w/ Kenji Tei)
 <!-- 🇨🇳 Chenyu Hu — MS 2025, SWU (w/ Zheng Yang, Mingyue Zhang) -->
 3. 🇨🇳 Nianzhao Zheng — MS 2025, BS 2023, Waseda (w/ Kenji Tei)
-4. 🇨🇳 Zhenyu Mao — MS 2024, BS 2023, Waseda (w/ Kenji Tei) → PhD, City University of Hong Kong
+4. 🇨🇳 Zhenyu Mao — MS 2024, BS 2023, Waseda (w/ Kenji Tei) → PhD, HK CityU
 5. 🇮🇳 Prasanth — MS 2024, Waseda (w/ Kenji Tei)
 6. 🇨🇳 Tianchen Wang — MS 2024, Waseda (w/ Kenji Tei)
 7. 🇨🇳 Qingxin Chen — MS 2024, Waseda (w/ Kenji Tei) → LINE
@@ -58,10 +58,9 @@ Degrees completed in the group, with graduation years; → shows the first posit
 11. 🇯🇵 Kenta Suzuki — BS 2024, Waseda (w/ Kenji Tei)
 12. 🇨🇳 Yichen Ding — MS 2023, Waseda (w/ Kenji Tei)
 13. 🇨🇳 Jiajun Gu — MS 2023, Waseda (w/ Kenji Tei) → Huawei
+14. 🇨🇳 Jiali Ling — MS 2022, Waseda (w/ Kenji Tei)
 
 ### Visiting & Intern Students
 
-1. Zhiyao Wang, 🇯🇵 OsakaU, 2025.12-2026.1
-2. Zhenyu Mao, 🇭🇰 HK CityU, 2025.10
-3. Enhong Mu, 🇨🇳 SWU, 2025.8 -> Joined OsakaU from 2026.10
-<!-- 4. Wei Wang, 🇦🇺 Monash -> Waseda, 2025.4 -->
+1. Enhong Mu, 🇨🇳 SWU, 2025.8 → Joined OsakaU from 2026.10
+<!-- 2. Wei Wang, 🇦🇺 Monash → Waseda, 2025.4 -->
