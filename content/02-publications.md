@@ -62,6 +62,7 @@ toc: false
 
 
 ## International Conference Paper
+1. Mingyue Zhang, Jie Hu, Jianglin Qiao, Xin Ren, Hanrui Zhao, Nianyu Li, <u>Jialong Li</u>, "Learning Scalable Safe Multi-Agent Control with Graph Attention Mean-Field Policies and Decentralized Control Barrier Functions", *41st Annual AAAI Conference on Artificial Intelligence (AAAI)*, 2027.
 1. Yijun Lu, Zhen Tian, <u>Jialong Li</u>, Naoyasu Ubayashi, Hironori Washizaki, "IUPF: A Parallel Mean-Field Multi-Agent Planning Framework for Interactive Autonomous Driving", *The 24th IEEE International Symposium on Parallel and Distributed Processing with Applications (ISPA)*, full regular paper, 2026.
 1. Yijun Lu, Zheng Lin, Zihan Fang, Yuyin Ma, Jing Yang, Lip Yee Por, Yinqiu Liu, <u>Jialong Li</u>, "AdaK-MoE: Entropy-Guided Adaptive Expert Budget for Efficient Mixture-of-Experts Inference", *The 12th IEEE International Conference on Cloud and Big Data Computing (CBDCom)*, regular paper, 2026. <strong><a href="/jialongli/assets/awards/cbdcom-2026-outstanding-paper-award.pdf" target="_blank" rel="noopener" style="color: red;">CBDCom 2026 Outstanding Paper Award</a></strong>.
 1. Minami Yoda, <u>Jialong Li</u>, Yasuyuki Tahara, Yuichi Sei, Yutaka Matsuno, "Holistic Fashion Classification via Structured LLM Semantics and 2D YIN/YANG Theory", *16th International Conference on Artificial Intelligence-empowered Software Engineering (AIESE)*, 4 pages, 2026.7.
