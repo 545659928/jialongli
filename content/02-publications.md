@@ -63,6 +63,8 @@ toc: false
 
 
 ## International Conference Paper
+1. Bowen Jiang, <u>Jialong Li</u>, Anne Koziolek, Tianhai Liu, Weixing Zhang, "Silent Amnesia: Do LLM Agent Frameworks Guard and Test Summary Compaction?", *IEEE/ACM 49th International Conference on Software Engineering: New Ideas and Emerging Results (ICSE-NIER)*, 4 pages, 2027.
+1. Tianhai Liu, Rohith Kumar Shanmuganathan, Bernhard Beckert, Bowen Jiang, Weixing Zhang, <u>Jialong Li</u>, "How Green Is Loop-Bound Computation for Bounded Model Checking? A Registered Report", *11th International Workshop on Green and Sustainable Software (GREENS@ICSE)*, registered report, 2027.
 1. <u>Jialong Li</u>, Zhenyu Mao, Zhiyao Wang, Thomas Vogel, Matteo Camilli, Hironori Washizaki, "What Carries Over? An Experience Report on Students' Transfer of Software Testing Concepts to LLM-Based Software", *IEEE/ACM 49th International Conference on Software Engineering: Software Engineering Education and Training (ICSE-SEET)*, 12 pages, 2027.
 1. <u>Jialong Li</u>, Weixing Zhang, Bowen Jiang, Nianyu Li, Christos Tsigkanos, Hironori Washizaki, "LLM Drafts, Tool Evidence, and Human Judgment: An Experience Report on LLM-Supported Formal Methods Education", *IEEE/ACM 49th International Conference on Software Engineering: Software Engineering Education and Training (ICSE-SEET)*, 12 pages, 2027.
 1. Mingyue Zhang, Jie Hu, Jianglin Qiao, Xin Ren, Hanrui Zhao, Nianyu Li, <u>Jialong Li</u>, "Learning Scalable Safe Multi-Agent Control with Graph Attention Mean-Field Policies and Decentralized Control Barrier Functions", *41st Annual AAAI Conference on Artificial Intelligence (AAAI)*, 2027.
