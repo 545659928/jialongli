@@ -63,6 +63,8 @@ toc: false
 
 
 ## International Conference Paper
+1. <u>Jialong Li</u>, Zhenyu Mao, Zhiyao Wang, Thomas Vogel, Matteo Camilli, Hironori Washizaki, "What Carries Over? An Experience Report on Students' Transfer of Software Testing Concepts to LLM-Based Software", *IEEE/ACM 49th International Conference on Software Engineering: Software Engineering Education and Training (ICSE-SEET)*, 12 pages, 2027.
+1. <u>Jialong Li</u>, Weixing Zhang, Bowen Jiang, Nianyu Li, Christos Tsigkanos, Hironori Washizaki, "LLM Drafts, Tool Evidence, and Human Judgment: An Experience Report on LLM-Supported Formal Methods Education", *IEEE/ACM 49th International Conference on Software Engineering: Software Engineering Education and Training (ICSE-SEET)*, 12 pages, 2027.
 1. Mingyue Zhang, Jie Hu, Jianglin Qiao, Xin Ren, Hanrui Zhao, Nianyu Li, <u>Jialong Li</u>, "Learning Scalable Safe Multi-Agent Control with Graph Attention Mean-Field Policies and Decentralized Control Barrier Functions", *41st Annual AAAI Conference on Artificial Intelligence (AAAI)*, 2027.
 1. Yijun Lu, Zhen Tian, <u>Jialong Li</u>, Naoyasu Ubayashi, Hironori Washizaki, "IUPF: A Parallel Mean-Field Multi-Agent Planning Framework for Interactive Autonomous Driving", *The 24th IEEE International Symposium on Parallel and Distributed Processing with Applications (ISPA)*, full regular paper, 2026.
 1. Yijun Lu, Zheng Lin, Zihan Fang, Yuyin Ma, Jing Yang, Lip Yee Por, Yinqiu Liu, <u>Jialong Li</u>, "AdaK-MoE: Entropy-Guided Adaptive Expert Budget for Efficient Mixture-of-Experts Inference", *The 12th IEEE International Conference on Cloud and Big Data Computing (CBDCom)*, regular paper, 2026. <strong><a href="/jialongli/assets/awards/cbdcom-2026-outstanding-paper-award.pdf" target="_blank" rel="noopener" style="color: red;">CBDCom 2026 Outstanding Paper Award</a></strong>.
@@ -137,35 +139,35 @@ toc: false
 
 ## Other Items (Domestic Japanese conferences, Presentations)
 
-<!-- 1. Weixing Zhang, Jinying Li, Bowen Jiang, Tianhai Liu, <u>Jialong Li</u>, Anne Koziolek, "Where Did the Hallucinated Packages Go? Tracing Agent-Attributed Dependency Additions in Course-Related Repositories", *1st Workshop on Software Supply Chain Security (ChainSEC 2027), co-located with ICSE 2027*, talk proposal (non-archival), 2027.4. (Submitted 2026-11-20; uncomment if accepted.) -->
-1. 品田 名留, <u>李 家隆</u>, 依田 みなみ, 松野 裕, "生成AI支援PBLにおける成果物の動作・要件の達成と成果物理解度の実態調査", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, pp. 19-24, 2026.11.
-2. 小笠原 翼, 依田 みなみ, <u>李 家隆</u>, 松野 裕, 鄭 顕志, "モバイルプラットフォームにおけるプログラミング教育用シリアスゲームの実態調査", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, pp. 43-48, 2026.7.
-3. 石水 優成, 生方 寿英, <u>李 家隆</u>, 鄭 顕志, "実行時指向性制御器合成に基づく段階的 ODD 縮退機構：自動運転支援を例とした Lingua Franca 上の試作", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, pp. 163-168, 2026.7.
-4. 小山 諒也, 王 志堯, <u>李 家隆</u>, 土屋 達弘, 鄭 顕志, "ユーザレビューに基づくアクセシビリティ違反レポートの理解支援手法", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, pp. 173-178, 2026.7.
-5. 青柳 龍太, 范 優美, <u>李 家隆</u>, 鄭 顕志, "オープンソースLLMエージェントフレームワークにおける権限管理メカニズムの実証調査", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, pp. 97-102, 2026.7.
-6. 品田 名留, 片岡 葉奈, <u>李 家隆</u>, 依田 みなみ, 松野 裕, "プロンプト分析ツールを用いた生成AIプログラミング学習の評価", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, pp. 91-96, 2026.3.
-7. 石水 優成, 生方 寿英, 牟 恩弘, <u>李 家隆</u>, 鄭 顕志, "オンザフライ離散制御器合成における強化学習探索方策の学習環境と汎化性能の評価", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, pp. 130-134, 2026.3.
-8. 小山 諒也, 王 志堯, <u>李 家隆</u>, 鄭 顕志, "エッジ環境を想定した LLM 生成計画への LTL 安全性検証の適用と評価", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, pp. 121-125, 2026.3.
-9. 胡 晨玉, 石水 優成, <u>李 家隆</u>, 鄭 顕志, "動的ポイズニング攻撃に対するスライディングウィンドウ上側信頼限界を用いた連合学習の適応的防御", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, pp. 126-129, 2026.3.
-10. 石水 優成, <u>李 家隆</u>, 鄭 顕志, "LLMを用いた離散制御器合成のための制御問題の自動修正", *22nd IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2025.11.
-11. Chenyu Hu, <u>Jialong Li</u>, Kenji Tei, "Toward Robust Federated Learning via Runtime Adaptation of Aggregation", *22nd IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2025.11.
-12. Toshihide Ubukata, Enhong Mu, Takuto Yamauch, Mingyue Zhang, <u>Jialong Li</u>, Kenji Tei, "Enhancing Controller Synthesis via Graph-Based Reinforcement Learning", *IPSJ/SIGSE Software Engineering Symposium (SES2025)*, poster session, 2025.9.
-13. <u>Jialong Li</u>, Shogo Morita, Wei Wang, Yan Zhang, Takuto Yamauchi, Kenji Tei, "[Global Progress or Local Intent? Exploring Human Perceptions of Communication Strategies in Human-Robot Collaboration](https://doi.org/10.1587/transinf.2025EDL8017)", *IEICE Transactions on Information and Systems (Letter paper)*, Vol. E108-D, No. 10, pp. 1260-1264, 2025.10.
-14. Sinan Chen, Liuyi Yang, Yangmei Xie, Zhiyi Zhu, <u>Jialong Li</u>, Yue Zhang, Miao Zhang, "Developing a Web Service for Creating E-Learning Video Using Digital Human and Educational Content", *8th Eurasian Conference on Educational Innovation (ECEI)*, 2025.2.
-15. 蔡 金雨, <u>李 家隆</u>, 鄭 顕志, "ソーシャルメディア規制回避に向けた言語適応の動態分析：LLMベースのマルチエージェントシミュレーションによる検証", *21st IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2024.11.
-16. Mingyue Zhang, <u>Jialong Li</u>, Nianyu Li, "Large Language Model-Based Automated Smoke Testing Framework for Role-Playing Game Quests (in Chinese)", *CCF ChinaSoft 2024*, 2024.11.
-17. <u>李 家隆</u>, 鄭 顕志, "離散制御器による経路探索ロボットの開発", *21st IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2024.11.
-18. 石水 優成, <u>李 家隆</u>, 鄭 顕志, "LLMを用いた適応ルールの自動最適化", *21st IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2024.11.
-19. 森田尚吾, <u>李 家隆</u>, 鄭 顕志, "色覚異常者のためのLLMを使用したARにおける文字サポート", *21st IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2024.11.
-20. Toshihide Ubukata, <u>Jialong Li</u>, Kenji Tei, "[Diffusion Model for Planning: A Systematic Literature Review](https://doi.org/10.48550/arXiv.2408.10266)", *arXiv preprint arXiv:2408.10266*, 2024.8.
-21. 阿部 凌太郎, <u>李 家隆*</u>, 蔡 金雨, 本位田 真一, 鄭 顕志, "パーソナライズされたシールディングを用いた自動運転における知覚安全性向上のためのアプローチ", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, pp. 67-72, 2024.3.
-22. Tianchen Wang, <u>Jialong Li</u>, Kenji Tei, "Sensor Fusion Based 3d Object Detection with Self-adaptive Depth Completion in the Autonomous Driving Scenario", *19th IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2022.11.
-23. Qinxin Chen, <u>Jialong Li</u>, Kenji Tei, "A TOR delivering method that promotes situation awareness", *19th IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2022.11.
-24. Jinyu Cai, <u>Jialong Li</u>, Kenji Tei, "Value Iteration Residual Network", *19th IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2022.11.
-25. Zhenyu Mao, <u>Jialong Li</u>, Kenji Tei, "The User Is King: Personalized Trip Recommendation with User Preference Guarantee", *19th IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2022.11.
-26. Senthilvelan Prasanth, <u>Jialong Li</u>, Kenji Tei, "Safe Reinforcement Learning via Hierarchical Adaptive Shielding", *19th IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2022.11.
-27. Zhiwei Shen, <u>Jialong Li</u>, Kenji Tei, "Safe Multi-Agent Reinforcement Learning via Distributed Adaptive Shielding", *19th IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2022.11.
-28. Jiali Ling, <u>Jialong Li</u>, Kenji Tei, Shinichi Honiden, "Towards Personalized Autonomous Driving: Deep Reinforcement Learning from Human Feedback", *Symposium on Multi Agent Systems for Harmonization 2021 (SMASH21 Summer Symposium)*, pp. 1-3, 2021.9.
-29. <u>Jialong Li</u>, "Analysis of changed game space for ensuring safety properties at runtime", *8th Asian Workshop on Advanced Software Engineering (AWASE)*, 2019.10.
-30. <u>李 家隆</u>, 相澤 和也, 鄭 顕志, 本位田 真一, "離散制御器合成における設計誤りを特定するための反例出力手法", *IPSJ/SIGSEソフトウェアエンジニアリングシンポジウム2020 (SES2020)*, 2020.9.
-31. <u>李 家隆</u>, 相澤 和也, 鄭 顕志, 鷲崎 弘宜, 本位田 真一, "実行時requirement enhancementのためのゲーム空間の差分分析アルゴリズム", *マルチメディア、分散、協調とモバイル (DICOMO) シンポジウム*, 2019.7.
+1. Weixing Zhang, Jinying Li, Bowen Jiang, Tianhai Liu, <u>Jialong Li</u>, Anne Koziolek, "Where Did the Hallucinated Packages Go? Tracing Agent-Attributed Dependency Additions in Course-Related Repositories", *1st Workshop on Software Supply Chain Security (ChainSEC 2027), co-located with ICSE 2027*, talk (non-archival), 2027.4.
+2. 品田 名留, <u>李 家隆</u>, 依田 みなみ, 松野 裕, "生成AI支援PBLにおける成果物の動作・要件の達成と成果物理解度の実態調査", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, pp. 19-24, 2026.11.
+3. 小笠原 翼, 依田 みなみ, <u>李 家隆</u>, 松野 裕, 鄭 顕志, "モバイルプラットフォームにおけるプログラミング教育用シリアスゲームの実態調査", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, pp. 43-48, 2026.7.
+4. 石水 優成, 生方 寿英, <u>李 家隆</u>, 鄭 顕志, "実行時指向性制御器合成に基づく段階的 ODD 縮退機構：自動運転支援を例とした Lingua Franca 上の試作", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, pp. 163-168, 2026.7.
+5. 小山 諒也, 王 志堯, <u>李 家隆</u>, 土屋 達弘, 鄭 顕志, "ユーザレビューに基づくアクセシビリティ違反レポートの理解支援手法", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, pp. 173-178, 2026.7.
+6. 青柳 龍太, 范 優美, <u>李 家隆</u>, 鄭 顕志, "オープンソースLLMエージェントフレームワークにおける権限管理メカニズムの実証調査", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, pp. 97-102, 2026.7.
+7. 品田 名留, 片岡 葉奈, <u>李 家隆</u>, 依田 みなみ, 松野 裕, "プロンプト分析ツールを用いた生成AIプログラミング学習の評価", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, pp. 91-96, 2026.3.
+8. 石水 優成, 生方 寿英, 牟 恩弘, <u>李 家隆</u>, 鄭 顕志, "オンザフライ離散制御器合成における強化学習探索方策の学習環境と汎化性能の評価", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, pp. 130-134, 2026.3.
+9. 小山 諒也, 王 志堯, <u>李 家隆</u>, 鄭 顕志, "エッジ環境を想定した LLM 生成計画への LTL 安全性検証の適用と評価", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, pp. 121-125, 2026.3.
+10. 胡 晨玉, 石水 優成, <u>李 家隆</u>, 鄭 顕志, "動的ポイズニング攻撃に対するスライディングウィンドウ上側信頼限界を用いた連合学習の適応的防御", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, pp. 126-129, 2026.3.
+11. 石水 優成, <u>李 家隆</u>, 鄭 顕志, "LLMを用いた離散制御器合成のための制御問題の自動修正", *22nd IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2025.11.
+12. Chenyu Hu, <u>Jialong Li</u>, Kenji Tei, "Toward Robust Federated Learning via Runtime Adaptation of Aggregation", *22nd IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2025.11.
+13. Toshihide Ubukata, Enhong Mu, Takuto Yamauch, Mingyue Zhang, <u>Jialong Li</u>, Kenji Tei, "Enhancing Controller Synthesis via Graph-Based Reinforcement Learning", *IPSJ/SIGSE Software Engineering Symposium (SES2025)*, poster session, 2025.9.
+14. <u>Jialong Li</u>, Shogo Morita, Wei Wang, Yan Zhang, Takuto Yamauchi, Kenji Tei, "[Global Progress or Local Intent? Exploring Human Perceptions of Communication Strategies in Human-Robot Collaboration](https://doi.org/10.1587/transinf.2025EDL8017)", *IEICE Transactions on Information and Systems (Letter paper)*, Vol. E108-D, No. 10, pp. 1260-1264, 2025.10.
+15. Sinan Chen, Liuyi Yang, Yangmei Xie, Zhiyi Zhu, <u>Jialong Li</u>, Yue Zhang, Miao Zhang, "Developing a Web Service for Creating E-Learning Video Using Digital Human and Educational Content", *8th Eurasian Conference on Educational Innovation (ECEI)*, 2025.2.
+16. 蔡 金雨, <u>李 家隆</u>, 鄭 顕志, "ソーシャルメディア規制回避に向けた言語適応の動態分析：LLMベースのマルチエージェントシミュレーションによる検証", *21st IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2024.11.
+17. Mingyue Zhang, <u>Jialong Li</u>, Nianyu Li, "Large Language Model-Based Automated Smoke Testing Framework for Role-Playing Game Quests (in Chinese)", *CCF ChinaSoft 2024*, 2024.11.
+18. <u>李 家隆</u>, 鄭 顕志, "離散制御器による経路探索ロボットの開発", *21st IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2024.11.
+19. 石水 優成, <u>李 家隆</u>, 鄭 顕志, "LLMを用いた適応ルールの自動最適化", *21st IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2024.11.
+20. 森田尚吾, <u>李 家隆</u>, 鄭 顕志, "色覚異常者のためのLLMを使用したARにおける文字サポート", *21st IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2024.11.
+21. Toshihide Ubukata, <u>Jialong Li</u>, Kenji Tei, "[Diffusion Model for Planning: A Systematic Literature Review](https://doi.org/10.48550/arXiv.2408.10266)", *arXiv preprint arXiv:2408.10266*, 2024.8.
+22. 阿部 凌太郎, <u>李 家隆*</u>, 蔡 金雨, 本位田 真一, 鄭 顕志, "パーソナライズされたシールディングを用いた自動運転における知覚安全性向上のためのアプローチ", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, pp. 67-72, 2024.3.
+23. Tianchen Wang, <u>Jialong Li</u>, Kenji Tei, "Sensor Fusion Based 3d Object Detection with Self-adaptive Depth Completion in the Autonomous Driving Scenario", *19th IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2022.11.
+24. Qinxin Chen, <u>Jialong Li</u>, Kenji Tei, "A TOR delivering method that promotes situation awareness", *19th IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2022.11.
+25. Jinyu Cai, <u>Jialong Li</u>, Kenji Tei, "Value Iteration Residual Network", *19th IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2022.11.
+26. Zhenyu Mao, <u>Jialong Li</u>, Kenji Tei, "The User Is King: Personalized Trip Recommendation with User Preference Guarantee", *19th IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2022.11.
+27. Senthilvelan Prasanth, <u>Jialong Li</u>, Kenji Tei, "Safe Reinforcement Learning via Hierarchical Adaptive Shielding", *19th IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2022.11.
+28. Zhiwei Shen, <u>Jialong Li</u>, Kenji Tei, "Safe Multi-Agent Reinforcement Learning via Distributed Adaptive Shielding", *19th IEEE Transdisciplinary-Oriented Workshop for Emerging Researchers (IEEE TOWERS)*, 2022.11.
+29. Jiali Ling, <u>Jialong Li</u>, Kenji Tei, Shinichi Honiden, "Towards Personalized Autonomous Driving: Deep Reinforcement Learning from Human Feedback", *Symposium on Multi Agent Systems for Harmonization 2021 (SMASH21 Summer Symposium)*, pp. 1-3, 2021.9.
+30. <u>Jialong Li</u>, "Analysis of changed game space for ensuring safety properties at runtime", *8th Asian Workshop on Advanced Software Engineering (AWASE)*, 2019.10.
+31. <u>李 家隆</u>, 相澤 和也, 鄭 顕志, 本位田 真一, "離散制御器合成における設計誤りを特定するための反例出力手法", *IPSJ/SIGSEソフトウェアエンジニアリングシンポジウム2020 (SES2020)*, 2020.9.
+32. <u>李 家隆</u>, 相澤 和也, 鄭 顕志, 鷲崎 弘宜, 本位田 真一, "実行時requirement enhancementのためのゲーム空間の差分分析アルゴリズム", *マルチメディア、分散、協調とモバイル (DICOMO) シンポジウム*, 2019.7.
