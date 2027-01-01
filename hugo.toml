@@ -31,28 +31,20 @@ enableRobotsTXT = true
   [[menu.main]]
     name = "Home"
     url = "/"
-    weight = 10
-  [[menu.main]]
-    name = "Research"
-    url = "/research/"
-    weight = 20
-  [[menu.main]]
-    name = "Publications"
-    url = "/publications/"
-    weight = 30
-  [[menu.main]]
-    name = "Members"
-    url = "/members/"
-    weight = 40
-  [[menu.main]]
-    name = "CV"
-    url = "/cv/"
-    weight = 50
+    weight = 5
   [[menu.main]]
     name = "日本語"
     url = "/jp/"
-    weight = 60
+    weight = 10
+  [[menu.main]]
+    name = "English"
+    url = "/en/"
+    weight = 20
   [[menu.main]]
     name = "中文"
     url = "/zh/"
-    weight = 70
+    weight = 30
+  [[menu.main]]
+    name = "Publications & CV"
+    url = "/publications/"
+    weight = 40

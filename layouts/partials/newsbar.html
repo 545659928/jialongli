@@ -1,0 +1,43 @@
+{{- /* One-line news bar on Home. Everything is read from the Publications & CV page at build time. */ -}}
+{{- $src := "" -}}
+{{- with site.GetPage "/02-publications.md" }}{{ $src = .RawContent }}{{ end -}}
+{{- $pubs := "publications/" | relURL -}}
+{{- $items := slice -}}
+{{- $re := `(?m)^\d+\. .*?"(?:\[(.+?)\]\((https?://\S+)\)|([^"]+))", \*([^*]+)\*(.*)$` -}}
+{{- range slice (dict "id" "journal" "label" "Journal") (dict "id" "international-conference-paper" "label" "Conference") -}}
+  {{- $id := .id -}}{{- $label := .label -}}
+  {{- with index (split $src (printf `id="%s"` $id)) 1 -}}
+    {{- $body := index (split . "</details>") 0 -}}
+    {{- range first 3 (findRESubmatch $re $body) -}}
+      {{- $title := or (index . 1) (index . 3) -}}
+      {{- $url := or (index . 2) (printf "%s#%s" $pubs $id) -}}
+      {{- $venue := index . 4 -}}
+      {{- with findRESubmatch `\(([^()]+)\)\s*$` $venue }}{{ $venue = index (index . 0) 1 }}{{ end -}}
+      {{- $year := "" -}}
+      {{- with findRE `\b20\d\d\b` (index . 5) 1 }}{{ $year = index . 0 }}{{ end -}}
+      {{- $items = $items | append (dict "label" $label "text" $title "meta" (trim (printf "%s %s" $venue $year) " ") "url" $url) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- with index (split $src `id="awards"`) 1 -}}
+  {{- with findRESubmatch `(?m)^- ([^,]+), (.+), ([\d.]+)$` . 1 -}}
+    {{- $a := index . 0 -}}
+    {{- $items = $items | append (dict "label" "Award" "text" (printf "%s, %s" (index $a 1) (index $a 2)) "meta" (index $a 3) "url" (printf "%s#awards" $pubs)) -}}
+  {{- end -}}
+{{- end -}}
+{{- if $items -}}
+<div class="newsbar" role="region" aria-label="Latest updates">
+  <span class="newsbar-date"><span class="newsbar-dot" aria-hidden="true"></span>Updated {{ now.Format "2006-01-02" }}</span>
+  <div class="newsbar-items">
+    {{- range $i, $it := $items }}
+    <a class="newsbar-item" href="{{ $it.url }}"{{ if $i }} hidden{{ end }}><span class="newsbar-label">{{ $it.label }}</span><span class="newsbar-text">{{ $it.text }}</span>{{ with $it.meta }}<span class="newsbar-meta">{{ . }}</span>{{ end }}</a>
+    {{- end }}
+  </div>
+  <span class="newsbar-ctrl" hidden>
+    <button type="button" data-step="-1" aria-label="Previous">‹</button><span class="newsbar-pos"></span><button type="button" data-step="1" aria-label="Next">›</button>
+  </span>
+</div>
+<script src="{{ "js/newsbar.js" | relURL }}?v={{ readFile "static/js/newsbar.js" | md5 }}" defer></script>
+{{- else -}}
+  {{- warnf "newsbar: could not read content/02-publications.md; the bar is left out" -}}
+{{- end -}}

@@ -1,6 +1,6 @@
 <aside class="sidebar-card">
-  {{ $isJP := and .File (eq .File.BaseFileName "jp") }}
-  {{ $isZH := and .File (eq .File.BaseFileName "zh") }}
+  {{ $isJP := and .File (in (slice "jp" "05-jp") .File.BaseFileName) }}
+  {{ $isZH := and .File (in (slice "zh" "06-zh") .File.BaseFileName) }}
   {{ with .Site.Params.photo }}
     <img class="profile-photo" src="{{ . | relURL }}" alt="{{ $.Site.Params.name }}">
   {{ else }}
@@ -11,7 +11,7 @@
   {{ if $isJP }}
     <p class="sidebar-role"> 講師</p>
   {{ else if $isZH }}
-    <p class="sidebar-role">讲师（独立PI）</p>
+    <p class="sidebar-role">讲师（博导）</p>
   {{ else }}
     <p class="sidebar-role">{{ .Site.Params.role }}</p>
     {{ with .Site.Params.role2 }}

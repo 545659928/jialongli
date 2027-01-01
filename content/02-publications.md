@@ -1,22 +1,195 @@
 ---
-title: Publications
+title: Publications & CV
 url: /publications/
 toc: false
 ---
+<p class="jp-nav"><a href="#cv">CV</a>｜<a href="#members">Members</a>｜<a href="#publications">Publications</a></p>
+
+## CV {#cv}
+
+<details class="fold" id="work-experience">
+<summary><h3>Work Experience</h3></summary>
+
+- 2027/04~ (Expected): Associate Professor, Department of Information Science and Technology, The University of Osaka
+- 2025-present: Assistant Professor (fixed-term), Waseda Institute for Advanced Study, Waseda University
+  - 2026/01–2026/02: University of Konstanz, Germany (Zukunftskolleg Visiting Fellow)
+- 2025-present: Special-Appointed Research Fellow, School of Computing, Institute of Science Tokyo
+- 2023-2025: Research Associate, Department of Computer Science and Engineering, Waseda University
+- 2022-2023: Research Fellow DC2, JSPS
+
+</details>
+
+<details class="fold" id="education">
+<summary><h3>Education</h3></summary>
+
+- 2021-2025: Ph.D. in Computer Science, Waseda University, Japan
+  - Supervised by Prof. Kenji Tei, Prof. Hironori Washizaki, and Prof. Shinichi Honiden
+  - 2025/01-2025/02: Carnegie Mellon University, USA
+  - 2023/08-2023/09: Universidade de São Paulo, Brazil
+  - 2022/05-2022/12: Peking University, China
+- 2019-2021: M.Sc. in Computer Science, Waseda University, Japan
+- 2015-2019: B.Sc. in Computer Science (Major) and Intermedia Art and Science (Minor), Waseda University, Japan
+
+</details>
+
+<details class="fold" id="awards" data-count>
+<summary><h3>Awards</h3></summary>
+
+- Outstanding Paper Award, IEEE International Conference on Cloud and Big Data Computing, 2026.11
+- Best Presentation Award, IEEE International Conference on Software Engineering and Artificial Intelligence, 2025.6
+- Young Scientist Award, Waseda Research Institute for Science and Engineering, Waseda University, 2025.3
+- Best Paper Award, IEEE International Conference on Consumer Electronics Asia, 2024.11
+- Best Presentation Award, IEEE International Conference on Software Engineering and Artificial Intelligence, 2022.6
+- Best Presentation Award, IEEE International Conference on Industrial Engineering and Applications, 2022.4
+- CSCE Department Award, Waseda University, 2021.3
+
+</details>
+
+<details class="fold" id="funding" data-count>
+<summary><h3>Funding</h3></summary>
+
+- PI, *Reasoning Framework for Task Allocation and Assistance in Human-Autonomous System Collaboration*, Grants-in-Aid for Scientific Research (C), JSPS, 2025-2028
+- PI, *Adaptive Interactive Learning Framework with Multimodal Information and Large Language Models*, Artificial Intelligence Research Grant, Public Foundation of the Chubu Science and Technology Center, 2026-2027
+- PI, *Safeguarding the Joy of Player Creativity: Creative Game Testing via Living Player Personas*, Research Grant (A), Nakayama Foundation for Science & Technology, 2026-2027
+- Co-Investigator, *Runtime Model Framework for Maximizing Functional Continuity under Unanticipated Environmental Changes*, Grants-in-Aid for Scientific Research (B), JSPS, 2024-2027
+- PI, *Early Bird Program*, Waseda Research Institute for Science and Engineering, 2024-2025
+- PI, *Hybrid Runtime Adaptation Combining Requirement-driven Adaptation and Reinforcement Learning*, Research Fellowships for Young Scientists (DC2), JSPS, 2022-2024
+
+</details>
+
+<details class="fold" id="academic-services">
+<summary><h3>Academic Services</h3></summary>
+
+#### Reviewer and Editorial Roles
+
+- Guest Editor: *Electronics* and *Computers, Materials & Continua* special issues
+- Journal reviewer: TAAS, TVT, TMC, IJCHI, JIP, JSS, JSA, JISA, SR, Automated Software Engineering, Frontiers of Computer Science, Quantum Information Processing, and Humanities and Social Sciences Communications
+
+#### Conference Program Committee
+
+- SEAMS: PC (2026-2027), Artifact PC (2024-2027)
+- ISSTA: PC (2027)
+- ICST: PC (2027)
+- AIware: PC (2027)
+- SESoS: PC (2027)
+- ACSOS: PC (2025-2026), Poster & Artifact PC (2024-2026), Registration Chair (2025), Proceedings Chair (2026)
+- Asian PLoP: PC (2027)
+- APSEC: PC (2025-2026)
+- COMPSAC: PC (2026)
+- AITest: PC (2026)
+- ICC: TPC (2026)
+- ACM TRUST: TPC (2027)
+- SEAI: PC (2025)
+- FormaliSE: Artifact PC (2026)
+
+</details>
+
+<details class="fold" id="teaching">
+<summary><h3>Teaching</h3></summary>
+
+U for undergraduate program, G for graduate program.
+
+#### Courses
+
+- [G] Software Quality Assurance (Japanese-English hybrid), Waseda University, 2026
+- [U2] Introduction to C Programming, Waseda University, 2026
+- [U3] CSCE Laboratory - Microcomputers, Waseda University, 2026
+- [U2-U3] Laboratory courses: Laser and Holography, Introduction to Microscopes (Japanese), Waseda University, 2023-2024
+- [U2] Digital Circuit (Japanese), Waseda University, 2023-2024
+
+#### Teaching Assistant
+
+- [U1] Introduction to Java, Waseda University, 2019-2020
+- [U2] Algorithms and Data Structures, Waseda University, 2021-2023
+- [G] Autonomous Agent Systems, Waseda University, 2021-2023
+
+</details>
+
+## Members {#members}
+
+<details class="fold" id="phd-program" data-count>
+<summary><h3>PhD Program</h3></summary>
+
+1. 🇨🇳 Jinyu Cai (w/ Kenji Tei), Waseda, 2023.10- · MS 2023
+2. 🇨🇳 Chenyu Hu (w/ Kenji Tei), ScienceTokyo, 2025.10-
+3. 🇯🇵 Toshihide Ubukata (w/ Kenji Tei), ScienceTokyo, Industry PhD (Woven By Toyota), 2026.4- · MS 2026, BS 2024 (Waseda)
+4. 🇨🇳 Zhiyao Wang (w/ Tatsuhiro Tsuchiya), OsakaU, 2024.10-
+
+</details>
+
+<details class="fold" id="master-program" data-count>
+<summary><h3>Master Program</h3></summary>
+
+1. 🇨🇳 Enhong Mu (w/ Tatsuhiro Tsuchiya), OsakaU, 2026.10-
+2. 🇯🇵 Yusei Ishimizu (w/ Kenji Tei), ScienceTokyo, 2025.4- · BS 2025
+3. 🇯🇵 Shogo Morita (w/ Kenji Tei), ScienceTokyo, 2025.4- · BS 2025
+4. 🇯🇵 Ryoya Koyama (w/ Kenji Tei), ScienceTokyo, 2025.4-
+5. 🇯🇵 Ryuta Aoyagi (w/ Kenji Tei), ScienceTokyo, 2025.4-
+6. 🇨🇳 Shanmin Zhou (w/ Kenji Tei), Waseda, 2024.10- · BS 2024
+
+</details>
+
+<details class="fold" id="bachelor-program" data-count>
+<summary><h3>Bachelor Program</h3></summary>
+
+1. 🇯🇵 Tsubasa Ogasawara (w/ Kenji Tei), ScienceTokyo, 2026.4-
+
+</details>
+
+<details class="fold" id="visiting-internship" data-count>
+<summary><h3>Visiting / Internship</h3></summary>
+
+1. Wenkai Xing, Peking University, PhD
+2. Yuanfu Xie, Peking University, PhD
+3. Haotian Liu, Xiamen University, Undergraduate
+4. Boyan Zhang, Dalian University of Technology, Undergraduate
+5. Han-Sheng Lu, National Taiwan Ocean University, Undergraduate
+6. Dong-Yi Su, National Taiwan Ocean University, Undergraduate
+<!-- 7. Jing Zhou, MicroWorld Corporation, Industry Internship -->
+
+</details>
+
+<details class="fold" id="alumni" data-count>
+<summary><h3>Alumni</h3></summary>
+
+<!-- 一人一行：在我这里拿到的学位从高到低写，按最后一次毕业的年份倒序排；毕业年份按 6_Profile/6_学生指導.md。现役学生在我这里拿过的学位写在上面现役那一行。 -->
+
+Degrees completed in the group, with graduation years; → shows the first position after graduation.
+
+<!-- 1. 🇨🇳 Jinyu Cai — PhD 2027, MS 2023, Waseda (w/ Kenji Tei) → Startup Founder & CEO -->
+<!-- 1. 🇯🇵 Yusei Ishimizu — MS 2027, BS 2025, ScienceTokyo (w/ Kenji Tei) → Keyence -->
+<!-- 1. 🇯🇵 Ryoya Koyama — MS 2027, ScienceTokyo (w/ Kenji Tei) → Hakuhodo -->
+1. 🇨🇳 Yitong Shi — MS 2026, ScienceTokyo (w/ Kenji Tei)
+2. 🇯🇵 Ayumi Takai — MS 2026, ScienceTokyo (w/ Kenji Tei)
+<!-- 🇨🇳 Chenyu Hu — MS 2025, SWU (w/ Zheng Yang, Mingyue Zhang) -->
+3. 🇨🇳 Nianzhao Zheng — MS 2025, BS 2023, Waseda (w/ Kenji Tei)
+4. 🇨🇳 Zhenyu Mao — MS 2024, BS 2023, Waseda (w/ Kenji Tei) → PhD, HK CityU
+5. 🇮🇳 Prasanth — MS 2024, Waseda (w/ Kenji Tei)
+6. 🇨🇳 Tianchen Wang — MS 2024, Waseda (w/ Kenji Tei)
+7. 🇨🇳 Qingxin Chen — MS 2024, Waseda (w/ Kenji Tei) → LINE
+8. 🇯🇵 Ryotaro Abe — MS 2024, Waseda (w/ Kenji Tei)
+9. 🇮🇳 Gurseerat — BS 2024, Waseda (w/ Kenji Tei)
+10. 🇺🇸 Justin Miyoshi — BS 2024, Waseda (w/ Kenji Tei)
+11. 🇯🇵 Kenta Suzuki — BS 2024, Waseda (w/ Kenji Tei)
+12. 🇨🇳 Yichen Ding — MS 2023, Waseda (w/ Kenji Tei)
+13. 🇨🇳 Jiajun Gu — MS 2023, Waseda (w/ Kenji Tei) → Huawei
+14. 🇨🇳 Jiali Ling — MS 2022, Waseda (w/ Kenji Tei)
+
+#### Visiting & Intern Students
+
+1. Enhong Mu, 🇨🇳 SWU, 2025.8 → Joined OsakaU from 2026.10
+<!-- 2. Wei Wang, 🇦🇺 Monash → Waseda, 2025.4 -->
+
+</details>
+
+## Publications {#publications}
+
 *`*` indicates the corresponding author (student co-supervision, etc.).*
 <!-- Instruction to LLM: No need to update the number before items -->
 
-## arXiv
+<details class="fold" id="journal" data-count>
+<summary><h3>Journal</h3></summary>
 
-1. Bowen Jiang, Weixing Zhang, <u>Jialong Li</u>, Anne Koziolek, "[NiCoRec: Numeric Inter-Model Consistency Recovery via Semantics-Preserving Planning](https://arxiv.org/abs/2612.16696)", *arXiv preprint arXiv:2612.16696*, 2026.12.
-
-1. Zhiyao Wang, Yiming Peng, Munan Li, Mingyue Zhang, Guanghong Li, <u>Jialong Li</u>, Tatsuhiro Tsuchiya, "[AEGIS: Evidence-Guided Set Decisions for Requirement-to-Code Traceability](https://arxiv.org/abs/2611.30093)", *arXiv preprint arXiv:2611.30093*, 2026.11.
-
-1. Aviral Gandhi, Jinglue Xu, <u>Jialong Li</u>, Hitoshi Iba, "[LESS: Lightweight Evolutionary Supernet Search in Minutes](https://arxiv.org/abs/2610.01468)", *arXiv preprint arXiv:2610.01468*, 2026.10.
-
-1. Weixing Zhang, Bowen Jiang, Tianhai Liu, <u>Jialong Li</u>, Anne Koziolek, "[Augmentation with Dilution? A Large-Scale Empirical Study of Human Contributor Ecosystems After AI Coding Agent Adoption](https://arxiv.org/abs/2606.26289)", *arXiv preprint arXiv:2606.26289*, 2026.6.
-
-## Journal
 1. Bowen Jiang, Haowei Cheng, Yuhong Fu, Anne Koziolek, <u>Jialong Li</u>, Weixing Zhang, "[Requirements After the First Edit: Mining Late Requirement Emergence and Rework in Real-World Coding-Agent Sessions](https://arxiv.org/abs/2609.03028)", *ACM Transactions on Software Engineering and Methodology (TOSEM)*, Accepted, 2027.
 2. Mingyue Zhang, Enhong Mu, Nianyu Li, <u>Jialong Li</u>, "[An LLM-Enabled Approach to Task-Oriented DSL Construction and DSL-Driven Code Generation](https://www.jos.org.cn/jos/article/abstract/7841)", *Journal of Software (JOS)*, Accepted, 2027 (expected in Issue 8). (Original Chinese: 张明悦, 牟恩弘, 李念语, 李家隆, 「大语言模型赋能的任务导向DSL构建与DSL驱动代码生成方法」, 软件学报, 2027.)
 3. Xinyi Qing, Jiahao Sun, <u>Jialong Li</u>, Mingyue Zhang, "[FedNAD: A Neuron-level Anomaly Detection Method for Identifying Federated Backdoors via Magnitude Deviation and Update Direction](https://doi.org/10.1016/j.eswa.2026.135137)", *Expert Systems with Applications (ESWA)*, Vol. 336, Art. 135137, 2027.3.
@@ -63,7 +236,11 @@ toc: false
 44. Jinyu Cai, <u>Jialong Li</u>, Mingyue Zhang, Kenji Tei, "[Value Iteration Networks with Gated Summarization Module](https://doi.org/10.1109/ACCESS.2023.3286729)", *IEEE Access*, Vol. 11, pp. 60407-60420, 2023.6.
 45. <u>Jialong Li</u>, Kenji Tei, "[Efficient Difference Analysis of Guaranteeable Requirements for Fault-tolerant Self-adaptation](https://doi.org/10.2197/ipsjjip.31.186)", *Journal of Information Processing (JIP)*, Vol. 31, pp. 186-195, 2023.3.
 
-## International Conference Paper
+</details>
+
+<details class="fold" id="international-conference-paper" data-count>
+<summary><h3>International Conference Paper</h3></summary>
+
 1. <u>Jialong Li*</u>, Shaukat Ali, Paolo Arcaini, Muneera Bano, Daniela Damian, Jose Garcia-Alonso, Mohammad Reza Mousavi, Hironori Washizaki, Jianjun Zhao, "[From Requirements to Evidence: A Vision for Traceability and Provenance in Quantum Software](https://arxiv.org/abs/2612.42466)", *International Workshop on Quantum Software Engineering (Q-SE@ICSE)*, vision paper, 2027.
 1. Weixing Zhang, Bowen Jiang, Xiaoliang Zhang, Sirui Liu, Tianhai Liu, <u>Jialong Li</u>, Anne Koziolek, "[Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents](https://arxiv.org/abs/2612.34508)", *20th International Conference on Cooperative and Human Aspects of Software Engineering (CHASE)*, extended abstract, 2027.
 1. Bowen Jiang, <u>Jialong Li</u>, Anne Koziolek, Tianhai Liu, Weixing Zhang, "Silent Amnesia: Do LLM Agent Frameworks Guard and Test Summary Compaction?", *IEEE/ACM 49th International Conference on Software Engineering: New Ideas and Emerging Results (ICSE-NIER)*, 4 pages, 2027.
@@ -142,7 +319,23 @@ toc: false
 65. <u>Jialong Li</u>', Kazuya Aizawa, Kenji Tei, Shinichi Honiden, "[Efficient Difference Analysis Algorithm for Runtime Requirement Degradation under System Functional Fault](https://doi.org/10.1109/euc50751.2020.00012)", *18th IEEE International Conference on Embedded and Ubiquitous Computing (EUC)*, pp. 33-40, 2020.12.
 66. <u>Jialong Li</u>, Kenji Tei, Shinichi Honiden, "[Identifying Achievable Goals for Adaptive Replanning against Runtime Environment Change](https://doi.org/10.1007/978-3-030-71187-0_87)", *20th International Conference on Intelligent Systems Design and Applications (ISDA)*, *Advances in Intelligent Systems and Computing*, Vol. 1351, pp. 945-955, 2020.12 (proceedings published 2021.6).
 
-## Other Items (Domestic Japanese conferences, Presentations)
+</details>
+
+<details class="fold" id="arxiv" data-count>
+<summary><h3>arXiv</h3></summary>
+
+1. Bowen Jiang, Weixing Zhang, <u>Jialong Li</u>, Anne Koziolek, "[NiCoRec: Numeric Inter-Model Consistency Recovery via Semantics-Preserving Planning](https://arxiv.org/abs/2612.16696)", *arXiv preprint arXiv:2612.16696*, 2026.12.
+
+1. Zhiyao Wang, Yiming Peng, Munan Li, Mingyue Zhang, Guanghong Li, <u>Jialong Li</u>, Tatsuhiro Tsuchiya, "[AEGIS: Evidence-Guided Set Decisions for Requirement-to-Code Traceability](https://arxiv.org/abs/2611.30093)", *arXiv preprint arXiv:2611.30093*, 2026.11.
+
+1. Aviral Gandhi, Jinglue Xu, <u>Jialong Li</u>, Hitoshi Iba, "[LESS: Lightweight Evolutionary Supernet Search in Minutes](https://arxiv.org/abs/2610.01468)", *arXiv preprint arXiv:2610.01468*, 2026.10.
+
+1. Weixing Zhang, Bowen Jiang, Tianhai Liu, <u>Jialong Li</u>, Anne Koziolek, "[Augmentation with Dilution? A Large-Scale Empirical Study of Human Contributor Ecosystems After AI Coding Agent Adoption](https://arxiv.org/abs/2606.26289)", *arXiv preprint arXiv:2606.26289*, 2026.6.
+
+</details>
+
+<details class="fold" id="other-items" data-count>
+<summary><h3>Other Items (Domestic Japanese conferences, Presentations)</h3></summary>
 
 1. Weixing Zhang, Jinying Li, Bowen Jiang, Tianhai Liu, <u>Jialong Li</u>, Anne Koziolek, "Where Did the Hallucinated Packages Go? Tracing Agent-Attributed Dependency Additions in Course-Related Repositories", *1st Workshop on Software Supply Chain Security (ChainSEC 2027), co-located with ICSE 2027*, accepted talk proposal (non-archival), 2027.4.
 2. 品田 名留, <u>李 家隆</u>, 依田 みなみ, 松野 裕, "[生成AI支援PBLにおける成果物の動作・要件の達成と成果物理解度の実態調査](https://www.ieice.org/publications/ken/summary.php?contribution_id=145967&lang=jp)", *電子情報通信学会 知能ソフトウェア工学研究会 (KBSE)*, Vol. 126, No. 249, pp. 19-24, 2026.11.
@@ -176,3 +369,5 @@ toc: false
 30. <u>Jialong Li</u>, "[Analysis of changed game space for ensuring safety properties at runtime](https://awase2019.github.io/#:~:text=Analysis%20of%20changed%20game%20space%20for%20ensuring%20safety%20properties%20at%20runtime)", *8th Asian Workshop on Advanced Software Engineering (AWASE)*, 2019.10.
 31. <u>李 家隆</u>, 相澤 和也, 鄭 顕志, 本位田 真一, "[離散制御器合成における設計誤りを特定するための反例出力手法](https://www.tei-lab.jp/post/2020-09-12/)", *IPSJ/SIGSEソフトウェアエンジニアリングシンポジウム2020 (SES2020)*, 2020.9.
 32. <u>李 家隆</u>, 相澤 和也, 鄭 顕志, 鷲崎 弘宜, 本位田 真一, "[実行時requirement enhancementのためのゲーム空間の差分分析アルゴリズム](https://tsys.jp/dicomo/2019/program/program_abst.html#5E-1)", *マルチメディア、分散、協調とモバイル (DICOMO) シンポジウム*, pp. 1066-1067, 2019.7 (published 2019.6).
+
+</details>

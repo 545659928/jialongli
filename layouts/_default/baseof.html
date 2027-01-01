@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+{{- $lang := "en" }}{{ with .File }}{{ if in .BaseFileName "jp" }}{{ $lang = "ja" }}{{ else if in .BaseFileName "zh" }}{{ $lang = "zh" }}{{ end }}{{ end }}
+<html lang="{{ $lang }}">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
     <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ with .Summary }}{{ . | plainify }}{{ else }}{{ .Site.Params.description }}{{ end }}{{ end }}">
-    <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+    <link rel="stylesheet" href="{{ "css/site.css" | relURL }}?v={{ readFile "static/css/site.css" | md5 }}">
   </head>
   <body>
     <div class="site-shell">
@@ -15,7 +16,8 @@
         </a>
         <nav class="site-nav" aria-label="Main">
           {{ range .Site.Menus.main }}
-            <a href="{{ .URL }}" {{ if or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }}class="is-active"{{ end }}>{{ .Name }}</a>
+            {{ if in (slice "日本語" "Publications & CV") .Name }}<span class="nav-sep" aria-hidden="true">|</span>{{ end }}
+            <a href="{{ .URL }}" {{ if or (eq $.RelPermalink (.URL | relURL)) (and $.IsHome (eq .Name "Home")) }}class="is-active"{{ end }}>{{ .Name }}</a>
           {{ end }}
         </nav>
       </header>
@@ -43,6 +45,7 @@
         </div>
       </footer>
     </div>
+    {{ if in .RawContent "class=\"fold\"" }}<script src="{{ "js/sections.js" | relURL }}?v={{ readFile "static/js/sections.js" | md5 }}"></script>{{ end }}
     <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a20ad2e6f3f746f7ac0200d8d0603566"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
 </html>
