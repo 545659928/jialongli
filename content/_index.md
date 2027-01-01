@@ -14,5 +14,5 @@ Before joining WIAS, I worked as a Research Associate in the Department of Compu
 During my Ph.D., I was also a visiting researcher at Carnegie Mellon University, Peking University, and the University of São Paulo, where I worked with Prof. Eunsuk Kang, Prof. Zhi Jin, and Prof. Elisa Yumi Nakagawa.
 
 - 日本語：<a href="{{< relref "05-jp.md" >}}" lang="ja">学生の方・共同研究をお考えの企業の方はこちら →</a>
-- English: <a href="{{< relref "en.md" >}}">Research and openings →</a>
+- English: <a href="{{< relref "04-en.md" >}}">Research and openings →</a>
 - 中文：<a href="{{< relref "06-zh.md" >}}" lang="zh">招生与实习信息 →</a>
