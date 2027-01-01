@@ -35,13 +35,11 @@ toc: false
 <details class="fold" id="awards" data-count>
 <summary><h3>Awards</h3></summary>
 
-- Outstanding Paper Award, IEEE International Conference on Cloud and Big Data Computing, 2026.11
+- Outstanding Paper Award, IEEE International Conference on Cloud and Big Data Computing, 2026.11 <!-- news: 2026-11 -->
 - Best Presentation Award, IEEE International Conference on Software Engineering and Artificial Intelligence, 2025.6
-- Young Scientist Award, Waseda Research Institute for Science and Engineering, Waseda University, 2025.3
 - Best Paper Award, IEEE International Conference on Consumer Electronics Asia, 2024.11
 - Best Presentation Award, IEEE International Conference on Software Engineering and Artificial Intelligence, 2022.6
 - Best Presentation Award, IEEE International Conference on Industrial Engineering and Applications, 2022.4
-- CSCE Department Award, Waseda University, 2021.3
 
 </details>
 
@@ -52,7 +50,6 @@ toc: false
 - PI, *Adaptive Interactive Learning Framework with Multimodal Information and Large Language Models*, Artificial Intelligence Research Grant, Public Foundation of the Chubu Science and Technology Center, 2026-2027
 - PI, *Safeguarding the Joy of Player Creativity: Creative Game Testing via Living Player Personas*, Research Grant (A), Nakayama Foundation for Science & Technology, 2026-2027
 - Co-Investigator, *Runtime Model Framework for Maximizing Functional Continuity under Unanticipated Environmental Changes*, Grants-in-Aid for Scientific Research (B), JSPS, 2024-2027
-- PI, *Early Bird Program*, Waseda Research Institute for Science and Engineering, 2024-2025
 - PI, *Hybrid Runtime Adaptation Combining Requirement-driven Adaptation and Reinforcement Learning*, Research Fellowships for Young Scientists (DC2), JSPS, 2022-2024
 
 </details>
@@ -190,11 +187,11 @@ Degrees completed in the group, with graduation years; → shows the first posit
 <details class="fold" id="journal" data-count>
 <summary><h3>Journal</h3></summary>
 
-1. Bowen Jiang, Haowei Cheng, Yuhong Fu, Anne Koziolek, <u>Jialong Li</u>, Weixing Zhang, "[Requirements After the First Edit: Mining Late Requirement Emergence and Rework in Real-World Coding-Agent Sessions](https://arxiv.org/abs/2609.03028)", *ACM Transactions on Software Engineering and Methodology (TOSEM)*, Accepted, 2027.
+1. Bowen Jiang, Haowei Cheng, Yuhong Fu, Anne Koziolek, <u>Jialong Li</u>, Weixing Zhang, "[Requirements After the First Edit: Mining Late Requirement Emergence and Rework in Real-World Coding-Agent Sessions](https://arxiv.org/abs/2609.03028)", *ACM Transactions on Software Engineering and Methodology (TOSEM)*, Accepted, 2027. <!-- news: 2026-12-18 -->
 2. Mingyue Zhang, Enhong Mu, Nianyu Li, <u>Jialong Li</u>, "[An LLM-Enabled Approach to Task-Oriented DSL Construction and DSL-Driven Code Generation](https://www.jos.org.cn/jos/article/abstract/7841)", *Journal of Software (JOS)*, Accepted, 2027 (expected in Issue 8). (Original Chinese: 张明悦, 牟恩弘, 李念语, 李家隆, 「大语言模型赋能的任务导向DSL构建与DSL驱动代码生成方法」, 软件学报, 2027.)
-3. Xinyi Qing, Jiahao Sun, <u>Jialong Li</u>, Mingyue Zhang, "[FedNAD: A Neuron-level Anomaly Detection Method for Identifying Federated Backdoors via Magnitude Deviation and Update Direction](https://doi.org/10.1016/j.eswa.2026.135137)", *Expert Systems with Applications (ESWA)*, Vol. 336, Art. 135137, 2027.3.
+3. Xinyi Qing, Jiahao Sun, <u>Jialong Li</u>, Mingyue Zhang, "[FedNAD: A Neuron-level Anomaly Detection Method for Identifying Federated Backdoors via Magnitude Deviation and Update Direction](https://doi.org/10.1016/j.eswa.2026.135137)", *Expert Systems with Applications (ESWA)*, Vol. 336, Art. 135137, 2027.3. <!-- news: 2026-11-14 -->
 4. Weixing Zhang, Bowen Jiang, Yuhong Fu, Haowei Cheng, Maximilian Hummel, Vincenzo Scotti, Nathan Hagel, <u>Jialong Li</u>, Georg Grossmann, Markus Stumptner, Regina Hebig, Daniel Strüber, Anne Koziolek, "[Large Language Models in Model-Driven Engineering: A Systematic Mapping Study](https://doi.org/10.1007/s10664-026-10921-4)", *Empirical Software Engineering (EMSE)*, Vol. 32, Issue 1, Art. 3, 2027.2.
-5. Munan Li, Zijian Li, Pengfei Wang, Zihan Chen, Hao Zhang, <u>Jialong Li</u>, Tony Q.S. Quek, "Prototype-Guided Hypergraph Contrastive Learning for Federated Cross-Domain Recommendation", *Pattern Recognition*, Accepted, 2026.
+5. Munan Li, Zijian Li, Pengfei Wang, Zihan Chen, Hao Zhang, <u>Jialong Li</u>, Tony Q.S. Quek, "Prototype-Guided Hypergraph Contrastive Learning for Federated Cross-Domain Recommendation", *Pattern Recognition*, Accepted, 2026. <!-- news: 2026-12-23 -->
 6. Yusei Ishimizu, Tsubasa Ogasawara, Toshihide Ubukata, Jinyu Cai, <u>Jialong Li*</u>, Kenji Tei, "An Empirical Study on Generalization of RL-based Exploration Policies under Different Learning Settings for On-the-fly Controller Synthesis", *Computer Software (JSSST)*, Accepted, 2026. (Original Japanese: 石水 優成, 小笠原 翼, 生方 寿英, 蔡 金雨, 李 家隆*, 鄭 顕志, 「オンザフライ離散制御器合成における異なる学習環境下の強化学習ベース探索方策の汎化性能に関する実証研究」, コンピュータソフトウェア, 2026.)
 7. Javier Cámara, Raffaela Mirandola, Kenji Tei, Nelly Bencomo, Matteo Camilli, Nicolás Cardozo, Ivana Dusparic, Fuyuki Ishikawa, Anne Koziolek, Livia Lestingi, <u>Jialong Li</u>, Marin Litoiu, Gabriel A. Moreno, Alessandro V. Papadopoulos, Diego Perez-Palacin, Danilo Pianini, Ralf Reussner, Genaína Rodrigues, Patrizia Scandurra, Vincenzo Scotti, Gabriel Tamura, Christos Tsigkanos, Karthik Vaidhyanathan, Gricel Vázquez, Norha M. Villegas, "[Uncertainty Interaction in Software-Intensive Systems: A Community Roadmap](https://doi.org/10.1145/3846384)", *ACM Transactions on Autonomous and Adaptive Systems (TAAS)*, Vol. 21, Issue 4, pp. 1-34, 2026.12.
 8. Zhenyu Mao, Jacky Keung, Yicheng Sun, Yifei Wang, Shuo Liu, <u>Jialong Li</u>, "[Towards Requirements Engineering for GenAI-Enabled Software: Bridging Responsibility Gaps through Human Oversight Requirements](https://doi.org/10.1016/j.infsof.2026.108319)", *Information and Software Technology (IST)*, Vol. 200, Art. 108319, 2026.12.
@@ -241,13 +238,13 @@ Degrees completed in the group, with graduation years; → shows the first posit
 <details class="fold" id="international-conference-paper" data-count>
 <summary><h3>International Conference Paper</h3></summary>
 
-1. <u>Jialong Li*</u>, Shaukat Ali, Paolo Arcaini, Muneera Bano, Daniela Damian, Jose Garcia-Alonso, Mohammad Reza Mousavi, Hironori Washizaki, Jianjun Zhao, "[From Requirements to Evidence: A Vision for Traceability and Provenance in Quantum Software](https://arxiv.org/abs/2612.42466)", *International Workshop on Quantum Software Engineering (Q-SE@ICSE)*, vision paper, 2027.
+1. <u>Jialong Li*</u>, Shaukat Ali, Paolo Arcaini, Muneera Bano, Daniela Damian, Jose Garcia-Alonso, Mohammad Reza Mousavi, Hironori Washizaki, Jianjun Zhao, "[From Requirements to Evidence: A Vision for Traceability and Provenance in Quantum Software](https://arxiv.org/abs/2612.42466)", *International Workshop on Quantum Software Engineering (Q-SE@ICSE)*, vision paper, 2027. <!-- news: 2026-12-19 -->
 1. Weixing Zhang, Bowen Jiang, Xiaoliang Zhang, Sirui Liu, Tianhai Liu, <u>Jialong Li</u>, Anne Koziolek, "[Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents](https://arxiv.org/abs/2612.34508)", *20th International Conference on Cooperative and Human Aspects of Software Engineering (CHASE)*, extended abstract, 2027.
-1. Bowen Jiang, <u>Jialong Li</u>, Anne Koziolek, Tianhai Liu, Weixing Zhang, "Silent Amnesia: Do LLM Agent Frameworks Guard and Test Summary Compaction?", *IEEE/ACM 49th International Conference on Software Engineering: New Ideas and Emerging Results (ICSE-NIER)*, 4 pages, 2027.
+1. Bowen Jiang, <u>Jialong Li</u>, Anne Koziolek, Tianhai Liu, Weixing Zhang, "Silent Amnesia: Do LLM Agent Frameworks Guard and Test Summary Compaction?", *IEEE/ACM 49th International Conference on Software Engineering: New Ideas and Emerging Results (ICSE-NIER)*, 4 pages, 2027. <!-- news: 2026-12-18 -->
 1. Tianhai Liu, Rohith Kumar Shanmuganathan, Bernhard Beckert, Bowen Jiang, Weixing Zhang, <u>Jialong Li</u>, "[How Green Is Loop-Bound Computation for Bounded Model Checking? A Registered Report](https://greensworkshop.github.io/#:~:text=How%20Green%20Is%20Loop%2DBound%20Computation%20for%20Bounded%20Model%20Checking%3F%20A%20Registered%20Report)", *11th International Workshop on Green and Sustainable Software (GREENS@ICSE)*, registered report, 2027.
-1. <u>Jialong Li</u>, Zhenyu Mao, Zhiyao Wang, Thomas Vogel, Matteo Camilli, Hironori Washizaki, "What Carries Over? An Experience Report on Students' Transfer of Software Testing Concepts to LLM-Based Software", *IEEE/ACM 49th International Conference on Software Engineering: Software Engineering Education and Training (ICSE-SEET)*, 12 pages, 2027.
-1. <u>Jialong Li</u>, Weixing Zhang, Bowen Jiang, Nianyu Li, Christos Tsigkanos, Hironori Washizaki, "LLM Drafts, Tool Evidence, and Human Judgment: An Experience Report on LLM-Supported Formal Methods Education", *IEEE/ACM 49th International Conference on Software Engineering: Software Engineering Education and Training (ICSE-SEET)*, 12 pages, 2027.
-1. Mingyue Zhang, Jie Hu, Jianglin Qiao, Xin Ren, Hanrui Zhao, Nianyu Li, <u>Jialong Li</u>, "Learning Scalable Safe Multi-Agent Control with Graph Attention Mean-Field Policies and Decentralized Control Barrier Functions", *41st Annual AAAI Conference on Artificial Intelligence (AAAI)*, 2027.
+1. <u>Jialong Li</u>, Zhenyu Mao, Zhiyao Wang, Thomas Vogel, Matteo Camilli, Hironori Washizaki, "What Carries Over? An Experience Report on Students' Transfer of Software Testing Concepts to LLM-Based Software", *IEEE/ACM 49th International Conference on Software Engineering: Software Engineering Education and Training (ICSE-SEET)*, 12 pages, 2027. <!-- news: 2026-12-18 -->
+1. <u>Jialong Li</u>, Weixing Zhang, Bowen Jiang, Nianyu Li, Christos Tsigkanos, Hironori Washizaki, "LLM Drafts, Tool Evidence, and Human Judgment: An Experience Report on LLM-Supported Formal Methods Education", *IEEE/ACM 49th International Conference on Software Engineering: Software Engineering Education and Training (ICSE-SEET)*, 12 pages, 2027. <!-- news: 2026-12-18 -->
+1. Mingyue Zhang, Jie Hu, Jianglin Qiao, Xin Ren, Hanrui Zhao, Nianyu Li, <u>Jialong Li</u>, "Learning Scalable Safe Multi-Agent Control with Graph Attention Mean-Field Policies and Decentralized Control Barrier Functions", *41st Annual AAAI Conference on Artificial Intelligence (AAAI)*, 2027. <!-- news: 2026-11-30 -->
 1. Yijun Lu, Zhen Tian, <u>Jialong Li</u>, Naoyasu Ubayashi, Hironori Washizaki, "IUPF: A Parallel Mean-Field Multi-Agent Planning Framework for Interactive Autonomous Driving", *The 24th IEEE International Symposium on Parallel and Distributed Processing with Applications (ISPA)*, full regular paper, 2026.
 1. Yijun Lu, Zheng Lin, Zihan Fang, Yuyin Ma, Jing Yang, Lip Yee Por, Yinqiu Liu, <u>Jialong Li</u>, "[AdaK-MoE: Entropy-Guided Adaptive Expert Budget for Efficient Mixture-of-Experts Inference](https://doi.org/10.1109/cbdcom71890.2026.00008)", *The 12th IEEE International Conference on Cloud and Big Data Computing (CBDCom)*, regular paper, pp. 7-12, 2026.11. <strong><a href="/jialongli/assets/awards/cbdcom-2026-outstanding-paper-award.pdf" target="_blank" rel="noopener" style="color: #166534;">CBDCom 2026 Outstanding Paper Award</a></strong>.
 1. Minami Yoda, <u>Jialong Li</u>, Yasuyuki Tahara, Yuichi Sei, Yutaka Matsuno, "[Holistic Fashion Classification via Structured LLM Semantics and 2D YIN/YANG Theory](https://doi.org/10.1109/iisa71656.2026.11705533)", *17th International Conference on Information, Intelligence, Systems & Applications (IISA)*, pp. 1-4, 2026.7.
@@ -323,6 +320,8 @@ Degrees completed in the group, with graduation years; → shows the first posit
 
 <details class="fold" id="arxiv" data-count>
 <summary><h3>arXiv</h3></summary>
+
+1. Haotian Liu, Mingyue Zhang, Nianyu Li, <u>Jialong Li</u>, "[Intent Debt Paid, Cognitive Debt Remains: An Empirical Study of Developer Understanding and Intent Traceability in Pre-Coding Review for LLM Coding Agents](https://arxiv.org/abs/2612.41683)", *arXiv preprint arXiv:2612.41683*, 2026.12.
 
 1. Bowen Jiang, Weixing Zhang, <u>Jialong Li</u>, Anne Koziolek, "[NiCoRec: Numeric Inter-Model Consistency Recovery via Semantics-Preserving Planning](https://arxiv.org/abs/2612.16696)", *arXiv preprint arXiv:2612.16696*, 2026.12.
 

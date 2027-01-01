@@ -460,34 +460,16 @@ h3 {
   align-items: center;
   gap: 14px;
   margin-bottom: 26px;
-  padding: 8px 12px;
+  padding: 10px 14px;
   border: 1px solid var(--line);
   border-radius: 6px;
   background: var(--surface-soft);
-  font-size: 0.9rem;
+  font-size: 0.92rem;
+  line-height: 1.6;
 }
 
 .newsbar [hidden] {
   display: none;
-}
-
-.newsbar-date,
-.newsbar-label,
-.newsbar-meta,
-.newsbar-pos {
-  flex: none;
-  color: var(--muted);
-  font-family: var(--mono);
-  font-size: 0.8rem;
-}
-
-.newsbar-dot {
-  display: inline-block;
-  width: 8px;
-  height: 8px;
-  margin-right: 8px;
-  border-radius: 50%;
-  background: #1a7f4b;
 }
 
 .newsbar-items {
@@ -496,20 +478,86 @@ h3 {
 }
 
 .newsbar-item {
-  display: flex;
+  display: grid;
+  grid-template-columns: 5.6rem minmax(0, 1fr);
+  grid-template-areas:
+    "date text"
+    "label line";
+  column-gap: 12px;
   align-items: baseline;
-  gap: 10px;
+  color: inherit;
   animation: newsbar-in 0.3s ease-out;
 }
 
-.newsbar-label {
+.newsbar-item:hover {
+  text-decoration: none;
+}
+
+.newsbar-item:hover .newsbar-text {
+  text-decoration: underline;
+}
+
+.newsbar-date,
+.newsbar-label,
+.newsbar-meta,
+.newsbar-pos {
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.8rem;
+}
+
+.newsbar-date {
+  grid-area: date;
+}
+
+.newsbar-item .newsbar-label {
+  grid-area: label;
   color: #166534;
 }
 
-.newsbar-text {
+.newsbar-text,
+.newsbar-sub,
+.newsbar-meta {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.newsbar-text {
+  grid-area: text;
+  color: var(--accent);
+}
+
+.newsbar-line {
+  grid-area: line;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  min-width: 0;
+}
+
+.newsbar-sub {
+  min-width: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.newsbar-sub u {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.newsbar-meta {
+  flex: none;
+}
+
+.newsbar-dot {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #1a7f4b;
 }
 
 .newsbar-ctrl {
@@ -541,13 +589,43 @@ h3 {
 
 @media (max-width: 640px) {
   .newsbar {
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 4px 10px;
+    position: relative;
+    padding: 10px 12px;
   }
 
-  .newsbar-items {
-    order: 3;
-    flex: 1 0 100%;
+  .newsbar-dot {
+    display: none;
+  }
+
+  .newsbar-ctrl {
+    position: absolute;
+    top: 7px;
+    right: 4px;
+  }
+
+  .newsbar-item {
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas:
+      "date label"
+      "text text"
+      "line line";
+  }
+
+  .newsbar-text {
+    display: -webkit-box;
+    min-height: 3.2em;
+    white-space: normal;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  .newsbar-line {
+    display: block;
+  }
+
+  .newsbar-sub,
+  .newsbar-meta {
+    display: block;
+    min-height: 1.6em;
   }
 }

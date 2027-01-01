@@ -1,36 +1,59 @@
-{{- /* One-line news bar on Home. Everything is read from the Publications & CV page at build time. */ -}}
+{{- /*
+  One-line news bar on Home: entries of the last two months on the Publications & CV page that carry a date tag,
+  newest first. The two months are counted from the day the site is built.
+  With fewer than 3 such entries, the 5 newest are shown instead, whatever their age.
+  To add an entry, end its line in content/02-publications.md with  <!-- news: 2026-12-18 -->
+  (acceptance date of a paper, date of an award, or date a grant was decided; 2026-11 is fine when the day is unknown).
+  What gets a tag: papers at venues rated 良好 or above, awards, and funding.
+*/ -}}
 {{- $src := "" -}}
 {{- with site.GetPage "/02-publications.md" }}{{ $src = .RawContent }}{{ end -}}
 {{- $pubs := "publications/" | relURL -}}
 {{- $items := slice -}}
-{{- $re := `(?m)^\d+\. .*?"(?:\[(.+?)\]\((https?://\S+)\)|([^"]+))", \*([^*]+)\*(.*)$` -}}
-{{- range slice (dict "id" "journal" "label" "Journal") (dict "id" "international-conference-paper" "label" "Conference") -}}
-  {{- $id := .id -}}{{- $label := .label -}}
+{{- $paper := `(?m)^\d+\. (.*?), "(?:\[(.+?)\]\((https?://\S+)\)|([^"]+))", \*([^*]+)\*(.*)<!-- news: ([\d-]+) -->\s*$` -}}
+{{- range slice "journal" "international-conference-paper" -}}
+  {{- $id := . -}}
   {{- with index (split $src (printf `id="%s"` $id)) 1 -}}
-    {{- $body := index (split . "</details>") 0 -}}
-    {{- range first 3 (findRESubmatch $re $body) -}}
-      {{- $title := or (index . 1) (index . 3) -}}
-      {{- $url := or (index . 2) (printf "%s#%s" $pubs $id) -}}
-      {{- $venue := index . 4 -}}
+    {{- range findRESubmatch $paper (index (split . "</details>") 0) -}}
+      {{- $venue := index . 5 -}}
       {{- with findRESubmatch `\(([^()]+)\)\s*$` $venue }}{{ $venue = index (index . 0) 1 }}{{ end -}}
-      {{- $year := "" -}}
-      {{- with findRE `\b20\d\d\b` (index . 5) 1 }}{{ $year = index . 0 }}{{ end -}}
-      {{- $items = $items | append (dict "label" $label "text" $title "meta" (trim (printf "%s %s" $venue $year) " ") "url" $url) -}}
+      {{- if ne $id "journal" -}}
+        {{- with findRE `\b20\d\d\b` (index . 6) 1 }}{{ $venue = printf "%s %s" $venue (index . 0) }}{{ end -}}
+      {{- end -}}
+      {{- $items = $items | append (dict "date" (index . 7) "key" (printf "%s/%03d" (substr (printf "%s-00" (index . 7)) 0 10) (sub 999 (len $items))) "label" "Accepted" "text" (or (index . 2) (index . 4)) "sub" (index . 1) "meta" $venue "url" (or (index . 3) (printf "%s#%s" $pubs $id))) -}}
     {{- end -}}
   {{- end -}}
 {{- end -}}
 {{- with index (split $src `id="awards"`) 1 -}}
-  {{- with findRESubmatch `(?m)^- ([^,]+), (.+), ([\d.]+)$` . 1 -}}
-    {{- $a := index . 0 -}}
-    {{- $items = $items | append (dict "label" "Award" "text" (printf "%s, %s" (index $a 1) (index $a 2)) "meta" (index $a 3) "url" (printf "%s#awards" $pubs)) -}}
+  {{- range findRESubmatch `(?m)^- ([^,]+), (.+), [\d.]+ <!-- news: ([\d-]+) -->\s*$` (index (split . "</details>") 0) -}}
+    {{- $items = $items | append (dict "date" (index . 3) "key" (printf "%s/%03d" (substr (printf "%s-00" (index . 3)) 0 10) (sub 999 (len $items))) "label" "Award" "text" (index . 1) "sub" (index . 2) "meta" "" "url" (printf "%s#awards" $pubs)) -}}
   {{- end -}}
 {{- end -}}
-{{- if $items -}}
-<div class="newsbar" role="region" aria-label="Latest updates">
-  <span class="newsbar-date"><span class="newsbar-dot" aria-hidden="true"></span>Updated {{ now.Format "2006-01-02" }}</span>
+{{- with index (split $src `id="funding"`) 1 -}}
+  {{- range findRESubmatch `(?m)^- ([^,*]+), \*([^*]+)\*, (.+), [\d-]+ <!-- news: ([\d-]+) -->\s*$` (index (split . "</details>") 0) -}}
+    {{- $items = $items | append (dict "date" (index . 4) "key" (printf "%s/%03d" (substr (printf "%s-00" (index . 4)) 0 10) (sub 999 (len $items))) "label" "Funding" "text" (index . 2) "sub" (index . 3) "meta" (index . 1) "url" (printf "%s#funding" $pubs)) -}}
+  {{- end -}}
+{{- end -}}
+{{- $tags := len (findRE `<!-- news: ` $src) -}}
+{{- if ne $tags (len $items) }}{{ warnf "newsbar: %d news tags in 02-publications.md but only %d could be read" $tags (len $items) }}{{ end -}}
+{{- $since := (now.AddDate 0 -2 0).Format "2006-01-02" -}}
+{{- $recent := slice -}}
+{{- range sort $items "key" "desc" -}}
+  {{- /* a date without a day counts until the end of its month */ -}}
+  {{- if ge (substr (printf "%s-31" .date) 0 10) $since }}{{ $recent = $recent | append . }}{{ end -}}
+{{- end -}}
+{{- if lt (len $recent) 3 }}{{ $recent = first 5 (sort $items "key" "desc") }}{{ end -}}
+{{- with $recent -}}
+<div class="newsbar" role="region" aria-label="Latest news">
+  <span class="newsbar-dot" aria-hidden="true"></span>
   <div class="newsbar-items">
-    {{- range $i, $it := $items }}
-    <a class="newsbar-item" href="{{ $it.url }}"{{ if $i }} hidden{{ end }}><span class="newsbar-label">{{ $it.label }}</span><span class="newsbar-text">{{ $it.text }}</span>{{ with $it.meta }}<span class="newsbar-meta">{{ . }}</span>{{ end }}</a>
+    {{- range $i, $it := . }}
+    <a class="newsbar-item" href="{{ $it.url }}"{{ if $i }} hidden{{ end }}>
+      <span class="newsbar-date">{{ $it.date }}</span>
+      <span class="newsbar-label">{{ $it.label }}</span>
+      <span class="newsbar-text">{{ $it.text }}</span>
+      <span class="newsbar-line"><span class="newsbar-sub">{{ $it.sub | safeHTML }}</span><span class="newsbar-meta">{{ $it.meta }}</span></span>
+    </a>
     {{- end }}
   </div>
   <span class="newsbar-ctrl" hidden>
@@ -38,6 +61,4 @@
   </span>
 </div>
 <script src="{{ "js/newsbar.js" | relURL }}?v={{ readFile "static/js/newsbar.js" | md5 }}" defer></script>
-{{- else -}}
-  {{- warnf "newsbar: could not read content/02-publications.md; the bar is left out" -}}
 {{- end -}}
